@@ -6,7 +6,7 @@ from .views import (
 )
 
 urlpatterns = [
-    path('', PostListCreateView.as_view(), name='post-list-create'),
-    path('<int:pk>/', PostRetrieveUpdateDestroyView.as_view(), name='post-detail'),
-    path('<int:post_id>/comments/', CommentListCreateView.as_view(), name='comment-list-create'),
+    path('posts/', PostListCreateView.as_view(), name='post-list-create'),
+    path('posts/<int:pk>/', PostRetrieveUpdateDestroyView.as_view(), name='post-detail'),
+    path('posts/<int:post_id>/comments/', CommentListCreateView.as_view(), name='comment-list-create'),
 ]

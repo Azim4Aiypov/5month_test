@@ -45,3 +45,8 @@ class PostDetailSerializer(serializers.ModelSerializer):
         model = Post
         fields = ('id', 'title', 'body', 'author', 'created_at', 'updated_at', 'is_published', 'comments')
         read_only_fields = ('id', 'created_at', 'updated_at', 'author')
+
+class PostCreateSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Post
+        fields = ['title', 'body', 'is_published']
